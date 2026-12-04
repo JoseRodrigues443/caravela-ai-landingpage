@@ -7,6 +7,7 @@ import { ThemeProvider } from "./context/ThemeContext";
 import { LanguageProvider } from "./context/LanguageContext";
 import PasswordGate from "./components/PasswordGate";
 import Index from "./pages/Index";
+import DemosHub from "./pages/DemosHub";
 import RadarLanding from "./pages/RadarLanding";
 import TrustLanding from "./pages/TrustLanding";
 import PulseLanding from "./pages/PulseLanding";
@@ -26,6 +27,14 @@ function App() {
             <BrowserRouter>
               <Routes>
                 <Route path="/" element={<Index />} />
+                <Route
+                  path="/demos"
+                  element={
+                    <PasswordGate variant="demos">
+                      <DemosHub />
+                    </PasswordGate>
+                  }
+                />
                 <Route
                   path="/radar"
                   element={

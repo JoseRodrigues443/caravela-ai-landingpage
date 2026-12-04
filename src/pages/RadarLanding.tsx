@@ -157,10 +157,10 @@ export default function RadarLanding() {
             Portal BASE · Diário da República · TED Europa · PT2030
           </div>
           <Link
-            to="/"
+            to="/demos"
             className="font-medium text-[#0B1F3A]/70 transition hover:text-[#C86D2D]"
           >
-            ← Suite Caravela
+            ← Todos os Demos
           </Link>
         </div>
       </div>

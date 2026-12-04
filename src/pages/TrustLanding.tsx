@@ -81,8 +81,8 @@ export default function TrustLanding() {
             <span className="hidden sm:inline">ZERO US CLOUD ACT EXPOSURE</span>
             <span className="hidden md:inline">EU AI ACT · GDPR · NIS2 READY</span>
           </div>
-          <Link to="/" className="text-slate-400 transition hover:text-emerald-400">
-            ← Caravela Suite
+          <Link to="/demos" className="text-slate-400 transition hover:text-emerald-400">
+            ← All Demos
           </Link>
         </div>
       </div>

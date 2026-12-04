@@ -144,8 +144,8 @@ export default function PulseLanding() {
             <span className="inline-flex h-2 w-2 rounded-full bg-orange-500" />
             Built for Software Houses, Dev Shops &amp; Fractional CTOs
           </div>
-          <Link to="/" className="font-medium text-zinc-500 transition hover:text-indigo-600">
-            ← Caravela Suite
+          <Link to="/demos" className="font-medium text-zinc-500 transition hover:text-indigo-600">
+            ← All Demos
           </Link>
         </div>
       </div>

@@ -5,6 +5,11 @@ import fs from "fs";
 import { componentTagger } from "lovable-tagger";
 
 const ROUTE_META: Record<string, { title: string; description: string; lang: string }> = {
+  demos: {
+    title: "Caravela Demos — Private SaaS Showcase",
+    description: "Private preview hub for Caravela Radar, Caravela Trust, and Caravela Pulse.",
+    lang: "en",
+  },
   radar: {
     title: "Caravela Radar — Inteligência de Concursos Públicos (Portal BASE & TED EU)",
     description:

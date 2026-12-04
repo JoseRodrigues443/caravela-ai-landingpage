@@ -5,7 +5,7 @@ import { ArrowRight, Lock } from "lucide-react";
 const EXPECTED_SHA256 = "4996d9d55dbc8feab09020309537638fff4e2478477cd2c893d767ed3cc87045";
 const STORAGE_KEY = "caravela_preview_unlocked_v1";
 
-type GateVariant = "radar" | "trust" | "pulse";
+type GateVariant = "demos" | "radar" | "trust" | "pulse";
 
 const VARIANT_STYLES: Record<
   GateVariant,
@@ -20,6 +20,16 @@ const VARIANT_STYLES: Record<
     subtitle: string;
   }
 > = {
+  demos: {
+    pageBg: "bg-[#F8FAFC] text-[#0A2342]",
+    card: "border-slate-200 bg-white shadow-lg",
+    badge: "bg-slate-100 text-[#0A2342]",
+    title: "Caravela Demos",
+    input: "border-slate-300 bg-white text-[#0A2342] focus:border-[#2CA58D]",
+    button: "bg-[#0A2342] text-white hover:bg-[#1D3557]",
+    label: "Private Hub",
+    subtitle: "Enter the preview password to access Radar, Trust, and Pulse demos.",
+  },
   radar: {
     pageBg: "bg-[#FAF8F4] text-[#0B1F3A]",
     card: "border-[#D4CBB8] bg-white shadow-sm",
