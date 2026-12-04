@@ -128,7 +128,11 @@ export default {
 				'pulse': 'pulse 3s ease-in-out infinite'
 			},
 			fontFamily: {
-				'sans': ['SF Pro Display', 'SF Pro Text', 'system-ui', 'sans-serif']
+				'sans': ['Plus Jakarta Sans', 'SF Pro Text', 'system-ui', 'sans-serif'],
+				'editorial': ['Instrument Serif', 'Georgia', 'serif'],
+				'space': ['Space Grotesk', 'system-ui', 'sans-serif'],
+				'outfit': ['Outfit', 'system-ui', 'sans-serif'],
+				'mono-code': ['JetBrains Mono', 'ui-monospace', 'monospace'],
 			}
 		}
 	},
